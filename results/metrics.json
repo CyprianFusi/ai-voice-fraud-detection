@@ -1,0 +1,15 @@
+{
+  "train": 24,
+  "test": 12,
+  "macro_f1": 0.13333333333333333,
+  "macro_precision": 0.2,
+  "macro_recall": 0.1,
+  "batch_ms": 1.6744999957154505,
+  "per_label_f1": {
+    "urgency": 0.0,
+    "authority": 0.0,
+    "secrecy": 0.0,
+    "sensitive_request": 0.6666666666666666,
+    "threat": 0.0
+  }
+}

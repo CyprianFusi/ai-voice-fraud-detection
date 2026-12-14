@@ -1,0 +1,4 @@
+-r requirements.txt
+streamlit>=1.35,<2
+soundfile>=0.12,<1
+faster-whisper>=1.1,<2
