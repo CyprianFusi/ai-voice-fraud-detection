@@ -10,7 +10,17 @@ Independent defensive research prototype, not affiliated with TrueSpeech. Not a 
 
 ## Screenshots
 
-![Voice-Fraud](https://raw.githubusercontent.com/CyprianFusi/ai-voice-fraud-detection/main/assets/ui_1.png)
+![Start screen of the Voice Fraud Research Demonstrator](assets/ui_1.png)
+*Start screen: research-use disclaimer, adjustable review threshold (default 0.50), German text input with "Analyse text", and a consent checkbox that must be ticked before WAV upload (max. 60 s) is enabled.*
+
+![Text analysis result](assets/ui_2.png)
+*Text mode: a synthetic German annotation ("Unangemessener Zeitdruck...") is scored per indicator. Urgency scores about 0.92, above the 0.50 threshold, so the status is `review`. The other four indicators stay near 0.15.*
+
+![Audio analysis, window 0](assets/ui_3.png)
+*Audio mode, first window (0-8 s): after consent, a WAV file is transcribed locally and scored. Sensitive-request scores about 0.80 and the window is flagged `review`. Per-window processing time is reported.*
+
+![Audio analysis, window 1](assets/ui_4.png)
+*Audio mode, second overlapping window (4-10 s): sensitive-request again leads (about 0.60), showing how scores vary between the overlapping 8 s windows (4 s hop) of one recording.*
 
 ## Quick start (Windows PowerShell)
 ```powershell

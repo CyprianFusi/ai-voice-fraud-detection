@@ -1,0 +1,159 @@
+[
+  {
+    "id": "01_urgency",
+    "text_file": "text/01_urgency.txt",
+    "expected_indicators": [
+      "urgency"
+    ],
+    "audio": [
+      {
+        "file": "audio/01_urgency_clean.wav",
+        "variant": "clean",
+        "seconds": 9.4
+      },
+      {
+        "file": "audio/01_urgency_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 9.4
+      }
+    ]
+  },
+  {
+    "id": "02_authority",
+    "text_file": "text/02_authority.txt",
+    "expected_indicators": [
+      "authority"
+    ],
+    "audio": []
+  },
+  {
+    "id": "03_secrecy",
+    "text_file": "text/03_secrecy.txt",
+    "expected_indicators": [
+      "secrecy"
+    ],
+    "audio": [
+      {
+        "file": "audio/03_secrecy_clean.wav",
+        "variant": "clean",
+        "seconds": 10.3
+      },
+      {
+        "file": "audio/03_secrecy_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 10.3
+      }
+    ]
+  },
+  {
+    "id": "04_sensitive_request",
+    "text_file": "text/04_sensitive_request.txt",
+    "expected_indicators": [
+      "sensitive_request"
+    ],
+    "audio": [
+      {
+        "file": "audio/04_sensitive_request_clean.wav",
+        "variant": "clean",
+        "seconds": 10.0
+      },
+      {
+        "file": "audio/04_sensitive_request_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 10.0
+      }
+    ]
+  },
+  {
+    "id": "05_threat",
+    "text_file": "text/05_threat.txt",
+    "expected_indicators": [
+      "threat"
+    ],
+    "audio": []
+  },
+  {
+    "id": "06_combo_urgency_authority",
+    "text_file": "text/06_combo_urgency_authority.txt",
+    "expected_indicators": [
+      "urgency",
+      "authority"
+    ],
+    "audio": [
+      {
+        "file": "audio/06_combo_urgency_authority_clean.wav",
+        "variant": "clean",
+        "seconds": 10.9
+      },
+      {
+        "file": "audio/06_combo_urgency_authority_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 10.9
+      }
+    ]
+  },
+  {
+    "id": "07_combo_secrecy_sensitive",
+    "text_file": "text/07_combo_secrecy_sensitive.txt",
+    "expected_indicators": [
+      "secrecy",
+      "sensitive_request"
+    ],
+    "audio": []
+  },
+  {
+    "id": "08_combo_threat_urgency",
+    "text_file": "text/08_combo_threat_urgency.txt",
+    "expected_indicators": [
+      "threat",
+      "urgency"
+    ],
+    "audio": []
+  },
+  {
+    "id": "09_benign_appointment",
+    "text_file": "text/09_benign_appointment.txt",
+    "expected_indicators": [],
+    "audio": [
+      {
+        "file": "audio/09_benign_appointment_clean.wav",
+        "variant": "clean",
+        "seconds": 8.2
+      },
+      {
+        "file": "audio/09_benign_appointment_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 8.2
+      }
+    ]
+  },
+  {
+    "id": "10_benign_verification",
+    "text_file": "text/10_benign_verification.txt",
+    "expected_indicators": [],
+    "audio": [
+      {
+        "file": "audio/10_benign_verification_clean.wav",
+        "variant": "clean",
+        "seconds": 9.4
+      },
+      {
+        "file": "audio/10_benign_verification_telephone_noisy.wav",
+        "variant": "telephone_noisy",
+        "seconds": 9.4
+      }
+    ]
+  },
+  {
+    "id": "11_benign_security_notice",
+    "text_file": "text/11_benign_security_notice.txt",
+    "expected_indicators": [],
+    "audio": []
+  },
+  {
+    "id": "12_benign_smalltalk",
+    "text_file": "text/12_benign_smalltalk.txt",
+    "expected_indicators": [],
+    "audio": []
+  }
+]
